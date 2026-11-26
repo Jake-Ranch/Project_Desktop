@@ -1,0 +1,18 @@
+# 可选：公式识别.py 顶部会 import 全部 OCR 引擎，
+# 想启用公式识别功能才需要安装这些（体积较大，首次运行会下载模型）
+#
+# 说明：项目最终采用的是 transformers + optimum + onnxruntime 直推
+# models/pix2text-mfr 的 ONNX 模型（已包含在 requirements.txt 中），
+# 下面这些是历史上试过、目前被 `if 0:` 关闭的备选引擎。
+
+# --- 备选 OCR 引擎 ---
+easyocr>=1.7.0
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+pix2text>=1.1
+pytesseract>=0.3.10          # 另需自行安装 Tesseract-OCR 本体
+
+# --- 实验性 VLM 调用（大模型识别公式（无API失败）.py）---
+openai>=1.0.0
+langchain-openai>=0.0.5
+langchain-core>=0.1.0

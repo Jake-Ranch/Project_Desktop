@@ -1,0 +1,25 @@
+# 统一换行：文本自动检测，二进制按原样保存
+* text=auto
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.gitignore text eol=lf
+
+# 二进制资源，禁止任何换行/编码转换
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.mp4  binary
+*.npy  binary
+*.npz  binary
+*.onnx binary
+*.dll  binary
+*.pyd  binary
+*.lib  binary
+*.exe  binary
+*.ps   binary
