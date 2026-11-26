@@ -53,7 +53,7 @@
 
 它同时是一个**桌面白板**：一个全屏、置顶、白底透明的 Tkinter 浮层，把光标、笔迹、尺子、橡皮擦、调色盘直接画在投影画面上，而鼠标事件穿透它落到真正的 Windows 桌面上。
 
-整个项目约 **5,900 行 Python**，没有训练任何模型，全部由几何标定 + MediaPipe 关键点 + OpenCV 拼出来。
+整个项目 **5,806 行 Python**（31 个模块），没有训练任何模型，全部由几何标定 + MediaPipe 关键点 + OpenCV 拼出来。
 
 <p align="center"><img src="docs/images/hardware-setup.jpg" width="620" alt="硬件吊装实拍"></p>
 
@@ -461,7 +461,7 @@ Highlights:
   palette on top of the projection, while mouse events pass through to the real desktop.
 - **Handwritten formula → LaTeX** with a local DeiT + TrOCR ONNX model, straight into the clipboard.
 
-≈5,900 lines of Python, no trained models of its own — pure geometry, OpenCV and MediaPipe.
+5,806 lines of Python across 31 modules, no trained models of its own — pure geometry, OpenCV and MediaPipe.
 Windows-only. Licensed MIT. Third-party notices in [NOTICE.md](NOTICE.md).
 
 **[▶ Watch the 2-minute demo](https://github.com/Jake-Ranch/Project_Desktop/releases/download/v1.0.0/demo-720p.mp4)**
